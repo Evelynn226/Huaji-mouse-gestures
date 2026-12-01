@@ -1,0 +1,28 @@
+1 24 "resources/huaji.manifest"
+101 ICON "resources/huaji.ico"
+
+1 VERSIONINFO
+FILEVERSION 0,4,1,0
+PRODUCTVERSION 0,4,1,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0
+FILEOS 0x40004L
+FILETYPE 0x1L
+FILESUBTYPE 0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Huaji mouse gestures"
+            VALUE "FileVersion", "0.4.1"
+            VALUE "OriginalFilename", "Huaji.exe"
+            VALUE "ProductName", "Huaji"
+            VALUE "ProductVersion", "0.4.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
